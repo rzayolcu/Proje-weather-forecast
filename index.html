@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hava Durumu</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+
+  <body>
+    
+    <div class="header">
+        <div class="nav">
+            <li class="logo">
+                    <a href=""><img src="https://openweathermap.org/themes/openweathermap/assets/img/logo_white_cropped.png" alt=""></a>
+            </li>
+            <div class="nav-menu">
+                <ul class="nav-menu-items">
+                    <li> <a href="initiatives.html">Our Initiatives</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <main class="home-wrapper">
+        <div class="first-section">
+            <div class="section-content-container">
+                <h1>
+                    <span class="orange-text">OpenWeather</span>
+                </h1>
+                <h2>
+                    <span class="white-text">Weather forecasts, nowcasts and history in a fast and elegant way</span>
+                </h2>
+            </div>
+        </div>
+        <div class="weather-section">
+            <div class="grey-container">
+                <div class="weather-menu">
+                    <form action="">
+                        <input type="text" id = "searchBar" placeholder="Search City">
+                        <button class="weather-section-button">Search</button>
+                    </form>
+                </div>
+            </div>
+            <div class="weather-content">
+                <div class="weather-info">
+                    <div class="city">ŞEHİR</div>
+                    <div class="temp-container">
+                        <div class="icon"><img id="weather-icon" src="a.png" alt="icon" style="height: 50px; width: 50px;">
+                        </div>
+                        <div class="temp">--°C </div>
+                    </div>
+                    <div class="about-container">
+                        <div class="feels-like">Hissedilen: --°C, </div>
+                        <div class="desc">Durum</div>
+                    </div>
+                    <div class="wind-info" >Rüzgar: -- m/s</div>
+                </div>
+                <div id="forecast" class="forecast-container"></div>
+                <div id="recent-searches" class="recent-searches"></div> 
+                </div>
+            </div>
+        </div>
+        <div class="collections-wrapper">
+            <div class="start-section">
+                <p>Use our <span style="color: #48484a;">Professional collections</span> to get extended weather data for any coordinates on the globe</p>
+                <br>
+                <span style="color: white; font-size: 16px;">For professionals and specialists with middle and large sized projects, we recommend our Professional collections. They include either an extended data set, or various tools for receiving and displaying data and more.</span>
+            </div>
+            <div class="grid-container">
+                <a href="" class="stats white-text">
+                    <div>
+                        <img src="https://openweathermap.org/themes/openweathermap/assets/img/landing/icon-1.png" alt="">
+                    </div>
+                    <h3>
+                        current
+                        <br>
+                        weather
+                    </h3>
+                    <span>(current)</span>
+                </a>
+                <a href="" class="stats white-text">
+                    <div>
+                        <img src="https://openweathermap.org/themes/openweathermap/assets/img/landing/icon-2.png" alt="">
+                    </div>
+                    <h3>
+                        hourly
+                        <br>
+                        forecast
+                    </h3>
+                    <span>(4 days)</span>
+                </a>
+                <a href="" class="stats white-text">
+                    <div>
+                        <img src="https://openweathermap.org/themes/openweathermap/assets/img/landing/icon-3.png" alt="">
+                    </div>
+                    <h3>
+                        daily
+                        <br>
+                        forecast
+                    </h3>
+                    <span>(16 days)</span>
+                </a>
+                <a href="" class="stats white-text">
+                    <div>
+                        <img src="https://openweathermap.org/themes/openweathermap/assets/img/landing/icon-4.png" alt="">
+                    </div>
+                    <h3>
+                        climatic
+                        <br>
+                        forecast
+                    </h3>
+                    <span>(30days)</span>
+                </a>
+                <a href="" class="stats white-text">
+                    <div>
+                        <img src="https://openweathermap.org/themes/openweathermap/assets/img/landing/icon-5.png" alt="">
+                    </div>
+                    <h3>
+                        historical
+                        <br>
+                        weather
+                    </h3>
+                    <span>(46+ years back)</span>
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script type= "module" src="app.js"></script>
+  </body>
+</html>
+
